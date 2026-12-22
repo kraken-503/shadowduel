@@ -1,0 +1,89 @@
+{
+  "source_pack": "Sengoku Pixel Pack",
+  "source_license": "CC0 1.0 Universal",
+  "source_pack_background_piece_count": 107,
+  "output_logical_resolution": [
+    1280,
+    720
+  ],
+  "texture_resolution": [
+    640,
+    360
+  ],
+  "render_scale": 2,
+  "filter": "nearest-neighbour",
+  "stages": [
+    {
+      "id": 0,
+      "name": "Moonlit Dojo",
+      "source_props": [
+        "bg_sengoku_far_02_00",
+        "bg_sengoku_far_01_00",
+        "bg_sengoku_far_03_02",
+        "bg_sengoku_mid_03_01",
+        "bg_sengoku_mid_01_00",
+        "bg_sengoku_mid_04_00",
+        "bg_sengoku_mid_05_04",
+        "bg_sengoku_near_03_06",
+        "bg_sengoku_near_03_05",
+        "bg_sengoku_near_03_01",
+        "bg_sengoku_near_03_03"
+      ],
+      "layers": [
+        "stage_0_sky.png",
+        "stage_0_far.png",
+        "stage_0_mid.png",
+        "stage_0_near.png",
+        "stage_0_floor.png"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Mist Bridge",
+      "source_props": [
+        "bg_sengoku_far_01_03",
+        "bg_sengoku_far_02_00",
+        "bg_sengoku_far_03_02",
+        "bg_sengoku_mid_03_02",
+        "bg_sengoku_mid_05_07",
+        "bg_sengoku_mid_03_01",
+        "bg_sengoku_mid_04_01",
+        "bg_sengoku_near_01_05",
+        "bg_sengoku_near_02_05",
+        "bg_sengoku_near_03_02",
+        "bg_sengoku_near_03_03"
+      ],
+      "layers": [
+        "stage_1_sky.png",
+        "stage_1_far.png",
+        "stage_1_mid.png",
+        "stage_1_near.png",
+        "stage_1_floor.png"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Lantern Temple",
+      "source_props": [
+        "bg_sengoku_far_01_02",
+        "bg_sengoku_far_02_00",
+        "bg_sengoku_far_03_02",
+        "bg_sengoku_mid_07_00",
+        "bg_sengoku_mid_02_01",
+        "bg_sengoku_mid_04_01",
+        "bg_sengoku_mid_05_05",
+        "bg_sengoku_near_03_06",
+        "bg_sengoku_near_03_05",
+        "bg_sengoku_near_03_01",
+        "bg_sengoku_near_03_02"
+      ],
+      "layers": [
+        "stage_2_sky.png",
+        "stage_2_far.png",
+        "stage_2_mid.png",
+        "stage_2_near.png",
+        "stage_2_floor.png"
+      ]
+    }
+  ]
+}

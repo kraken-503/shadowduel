@@ -1,0 +1,14 @@
+android/build/
+android/.gradle/
+
+.godot/
+*.translation
+*.tmp
+*.apk
+*.aab
+*.pck
+*.exe
+*.x86_64
+
+export_credentials.cfg
+

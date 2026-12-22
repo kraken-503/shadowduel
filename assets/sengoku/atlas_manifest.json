@@ -1,0 +1,1409 @@
+{
+  "source_pack": "Sengoku Pixel Pack",
+  "license": "CC0 1.0 Universal",
+  "frame_canvas": {
+    "width": 192,
+    "height": 112,
+    "pivot_x": 96,
+    "ground_y": 104,
+    "note": "Default canvas; individual hero entries override frame dimensions and x pivot when their source action cels are wider."
+  },
+  "heroes": {
+    "onmyoji": {
+      "display_name": "Onmyoji",
+      "atlas_path": "res://assets/sengoku/atlases/onmyoji_modular_atlas.png",
+      "frame_width": 192,
+      "frame_height": 112,
+      "atlas_columns": 8,
+      "atlas_rows": 4,
+      "visual_height": 78,
+      "pivot_x": 96,
+      "ground_y": 104,
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 2,
+          "fps": 8,
+          "loop": true,
+          "source_cell_width": 93,
+          "source_cell_height": 82,
+          "body_x": 20.0,
+          "foot_y": 78.0
+        },
+        "walk": {
+          "start": 2,
+          "frames": 4,
+          "fps": 10,
+          "loop": true,
+          "source_cell_width": 93,
+          "source_cell_height": 82,
+          "body_x": 20.0,
+          "foot_y": 78.0
+        },
+        "attack": {
+          "start": 6,
+          "frames": 4,
+          "fps": 8,
+          "loop": false,
+          "source_cell_width": 93,
+          "source_cell_height": 82,
+          "body_x": 20.0,
+          "foot_y": 78.0
+        },
+        "jump": {
+          "start": 10,
+          "frames": 1,
+          "fps": 8,
+          "loop": false,
+          "source_cell_width": 93,
+          "source_cell_height": 82,
+          "body_x": 20.0,
+          "foot_y": 78.0
+        },
+        "fall": {
+          "start": 11,
+          "frames": 1,
+          "fps": 8,
+          "loop": false,
+          "source_cell_width": 93,
+          "source_cell_height": 82,
+          "body_x": 20.0,
+          "foot_y": 78.0
+        },
+        "hurt": {
+          "start": 12,
+          "frames": 2,
+          "fps": 8,
+          "loop": false,
+          "source_cell_width": 93,
+          "source_cell_height": 82,
+          "body_x": 20.0,
+          "foot_y": 78.0
+        },
+        "death": {
+          "start": 14,
+          "frames": 4,
+          "fps": 8,
+          "loop": false,
+          "source_cell_width": 93,
+          "source_cell_height": 82,
+          "body_x": 20.0,
+          "foot_y": 78.0
+        },
+        "block": {
+          "start": 0,
+          "frames": 2,
+          "fps": 8,
+          "loop": false
+        },
+        "cast": {
+          "start": 6,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        },
+        "dash": {
+          "start": 2,
+          "frames": 4,
+          "fps": 14,
+          "loop": true
+        }
+      },
+      "weapon_sockets": {
+        "idle": [
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          }
+        ],
+        "walk": [
+          {
+            "hand": [
+              130,
+              61
+            ],
+            "angle": -0.25,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              130,
+              60
+            ],
+            "angle": -0.2,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              129,
+              61
+            ],
+            "angle": -0.25,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              130,
+              60
+            ],
+            "angle": -0.2,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          }
+        ],
+        "attack": [
+          {
+            "hand": [
+              111,
+              40
+            ],
+            "angle": -1.38,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              127,
+              63
+            ],
+            "angle": -0.05,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              122,
+              69
+            ],
+            "angle": 0.32,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          }
+        ],
+        "jump": [
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          }
+        ],
+        "fall": [
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          }
+        ],
+        "hurt": [
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              126,
+              61
+            ],
+            "angle": -0.22,
+            "off_hand": [
+              91,
+              82
+            ],
+            "off_angle": 0.25
+          }
+        ],
+        "death": [
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          }
+        ],
+        "block": [
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          }
+        ],
+        "cast": [
+          {
+            "hand": [
+              111,
+              40
+            ],
+            "angle": -1.38,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              127,
+              63
+            ],
+            "angle": -0.05,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              122,
+              69
+            ],
+            "angle": 0.32,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          }
+        ],
+        "dash": [
+          {
+            "hand": [
+              130,
+              61
+            ],
+            "angle": -0.25,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              130,
+              60
+            ],
+            "angle": -0.2,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              129,
+              61
+            ],
+            "angle": -0.25,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              130,
+              60
+            ],
+            "angle": -0.2,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          }
+        ],
+        "default": [
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          },
+          {
+            "hand": [
+              128,
+              61
+            ],
+            "angle": -0.28,
+            "off_hand": [
+              92,
+              83
+            ],
+            "off_angle": 0.25
+          }
+        ]
+      }
+    },
+    "miko": {
+      "display_name": "Miko",
+      "atlas_path": "res://assets/sengoku/atlases/miko_modular_atlas.png",
+      "frame_width": 192,
+      "frame_height": 112,
+      "atlas_columns": 8,
+      "atlas_rows": 4,
+      "visual_height": 89,
+      "pivot_x": 96,
+      "ground_y": 104,
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 2,
+          "fps": 8,
+          "loop": true,
+          "source_cell_width": 72,
+          "source_cell_height": 94,
+          "body_x": 21.0,
+          "foot_y": 89.0
+        },
+        "walk": {
+          "start": 2,
+          "frames": 4,
+          "fps": 10,
+          "loop": true,
+          "source_cell_width": 72,
+          "source_cell_height": 94,
+          "body_x": 21.0,
+          "foot_y": 89.0
+        },
+        "attack": {
+          "start": 6,
+          "frames": 4,
+          "fps": 8,
+          "loop": false,
+          "source_cell_width": 72,
+          "source_cell_height": 94,
+          "body_x": 21.0,
+          "foot_y": 89.0
+        },
+        "jump": {
+          "start": 10,
+          "frames": 1,
+          "fps": 8,
+          "loop": false,
+          "source_cell_width": 72,
+          "source_cell_height": 94,
+          "body_x": 21.0,
+          "foot_y": 89.0
+        },
+        "fall": {
+          "start": 11,
+          "frames": 1,
+          "fps": 8,
+          "loop": false,
+          "source_cell_width": 72,
+          "source_cell_height": 94,
+          "body_x": 21.0,
+          "foot_y": 89.0
+        },
+        "hurt": {
+          "start": 12,
+          "frames": 2,
+          "fps": 8,
+          "loop": false,
+          "source_cell_width": 72,
+          "source_cell_height": 94,
+          "body_x": 21.0,
+          "foot_y": 89.0
+        },
+        "death": {
+          "start": 14,
+          "frames": 4,
+          "fps": 8,
+          "loop": false,
+          "source_cell_width": 72,
+          "source_cell_height": 94,
+          "body_x": 21.0,
+          "foot_y": 89.0
+        },
+        "block": {
+          "start": 0,
+          "frames": 2,
+          "fps": 8,
+          "loop": false
+        },
+        "cast": {
+          "start": 6,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        },
+        "dash": {
+          "start": 2,
+          "frames": 4,
+          "fps": 14,
+          "loop": true
+        }
+      },
+      "weapon_sockets": {
+        "idle": [
+          {
+            "hand": [
+              115,
+              61
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              115,
+              62
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          }
+        ],
+        "walk": [
+          {
+            "hand": [
+              115,
+              61
+            ],
+            "angle": -0.26,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              115,
+              60
+            ],
+            "angle": -0.24,
+            "off_hand": [
+              93,
+              74
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              114,
+              61
+            ],
+            "angle": -0.26,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              115,
+              60
+            ],
+            "angle": -0.24,
+            "off_hand": [
+              93,
+              74
+            ],
+            "off_angle": 0.3
+          }
+        ],
+        "attack": [
+          {
+            "hand": [
+              113,
+              35
+            ],
+            "angle": -1.38,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              130,
+              52
+            ],
+            "angle": -0.04,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              117,
+              71
+            ],
+            "angle": 0.36,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              115,
+              61
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          }
+        ],
+        "jump": [
+          {
+            "hand": [
+              115,
+              61
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          }
+        ],
+        "fall": [
+          {
+            "hand": [
+              115,
+              61
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          }
+        ],
+        "hurt": [
+          {
+            "hand": [
+              115,
+              61
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              112,
+              63
+            ],
+            "angle": -0.25,
+            "off_hand": [
+              91,
+              75
+            ],
+            "off_angle": 0.3
+          }
+        ],
+        "death": [
+          {
+            "hand": [
+              112,
+              63
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              91,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              112,
+              63
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              91,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              112,
+              63
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              91,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              112,
+              63
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              91,
+              75
+            ],
+            "off_angle": 0.3
+          }
+        ],
+        "block": [
+          {
+            "hand": [
+              115,
+              61
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              115,
+              62
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          }
+        ],
+        "cast": [
+          {
+            "hand": [
+              113,
+              35
+            ],
+            "angle": -1.38,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              130,
+              52
+            ],
+            "angle": -0.04,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              117,
+              71
+            ],
+            "angle": 0.36,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              115,
+              61
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          }
+        ],
+        "dash": [
+          {
+            "hand": [
+              115,
+              61
+            ],
+            "angle": -0.26,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              115,
+              60
+            ],
+            "angle": -0.24,
+            "off_hand": [
+              93,
+              74
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              114,
+              61
+            ],
+            "angle": -0.26,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              115,
+              60
+            ],
+            "angle": -0.24,
+            "off_hand": [
+              93,
+              74
+            ],
+            "off_angle": 0.3
+          }
+        ],
+        "default": [
+          {
+            "hand": [
+              115,
+              61
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          },
+          {
+            "hand": [
+              115,
+              62
+            ],
+            "angle": -0.3,
+            "off_hand": [
+              93,
+              75
+            ],
+            "off_angle": 0.3
+          }
+        ]
+      }
+    },
+    "musashi": {
+      "display_name": "Miyamoto Musashi",
+      "atlas_path": "res://assets/sengoku/atlases/musashi_integrated_weapon_atlas.png",
+      "frame_width": 192,
+      "frame_height": 112,
+      "atlas_columns": 8,
+      "atlas_rows": 4,
+      "visual_height": 80.0,
+      "pivot_x": 96,
+      "ground_y": 104,
+      "weapon_embedded": true,
+      "weapon_identity": "katana",
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 2,
+          "fps": 8,
+          "loop": true
+        },
+        "walk": {
+          "start": 2,
+          "frames": 4,
+          "fps": 10,
+          "loop": true
+        },
+        "attack": {
+          "start": 6,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        },
+        "jump": {
+          "start": 10,
+          "frames": 1,
+          "fps": 8,
+          "loop": false
+        },
+        "fall": {
+          "start": 11,
+          "frames": 1,
+          "fps": 8,
+          "loop": false
+        },
+        "hurt": {
+          "start": 12,
+          "frames": 2,
+          "fps": 8,
+          "loop": false
+        },
+        "death": {
+          "start": 14,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        },
+        "block": {
+          "start": 18,
+          "frames": 2,
+          "fps": 8,
+          "loop": false
+        },
+        "cast": {
+          "start": 20,
+          "frames": 3,
+          "fps": 8,
+          "loop": false
+        },
+        "dash": {
+          "start": 23,
+          "frames": 2,
+          "fps": 8,
+          "loop": false
+        }
+      },
+      "source_alignment": {
+        "body_x": 63,
+        "foot_y": 78,
+        "source_pack_hero": "jp_hero_musashi"
+      }
+    },
+    "hanzo": {
+      "display_name": "Hattori Hanzō",
+      "atlas_path": "res://assets/sengoku/atlases/hanzo_integrated_weapon_atlas.png",
+      "frame_width": 192,
+      "frame_height": 112,
+      "atlas_columns": 8,
+      "atlas_rows": 4,
+      "visual_height": 83.0,
+      "pivot_x": 96,
+      "ground_y": 104,
+      "weapon_embedded": true,
+      "weapon_identity": "naginata",
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 2,
+          "fps": 8,
+          "loop": true
+        },
+        "walk": {
+          "start": 2,
+          "frames": 4,
+          "fps": 10,
+          "loop": true
+        },
+        "attack": {
+          "start": 6,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        },
+        "jump": {
+          "start": 10,
+          "frames": 1,
+          "fps": 8,
+          "loop": false
+        },
+        "fall": {
+          "start": 11,
+          "frames": 1,
+          "fps": 8,
+          "loop": false
+        },
+        "hurt": {
+          "start": 12,
+          "frames": 2,
+          "fps": 8,
+          "loop": false
+        },
+        "death": {
+          "start": 14,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        },
+        "block": {
+          "start": 18,
+          "frames": 2,
+          "fps": 8,
+          "loop": false
+        },
+        "cast": {
+          "start": 20,
+          "frames": 3,
+          "fps": 8,
+          "loop": false
+        },
+        "dash": {
+          "start": 23,
+          "frames": 2,
+          "fps": 8,
+          "loop": false
+        }
+      },
+      "source_alignment": {
+        "body_x": 63,
+        "foot_y": 80,
+        "source_pack_hero": "jp_hero_hanzo"
+      }
+    },
+    "nobunaga": {
+      "display_name": "Oda Nobunaga",
+      "atlas_path": "res://assets/sengoku/atlases/nobunaga_integrated_weapon_atlas.png",
+      "frame_width": 224,
+      "frame_height": 112,
+      "atlas_columns": 8,
+      "atlas_rows": 4,
+      "visual_height": 96.0,
+      "pivot_x": 112,
+      "ground_y": 104,
+      "weapon_embedded": true,
+      "weapon_identity": "nodachi",
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 2,
+          "fps": 8,
+          "loop": true
+        },
+        "walk": {
+          "start": 2,
+          "frames": 4,
+          "fps": 10,
+          "loop": true
+        },
+        "attack": {
+          "start": 6,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        },
+        "jump": {
+          "start": 10,
+          "frames": 1,
+          "fps": 8,
+          "loop": false
+        },
+        "fall": {
+          "start": 11,
+          "frames": 1,
+          "fps": 8,
+          "loop": false
+        },
+        "hurt": {
+          "start": 12,
+          "frames": 2,
+          "fps": 8,
+          "loop": false
+        },
+        "death": {
+          "start": 14,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        },
+        "block": {
+          "start": 18,
+          "frames": 2,
+          "fps": 8,
+          "loop": false
+        },
+        "cast": {
+          "start": 20,
+          "frames": 3,
+          "fps": 8,
+          "loop": false
+        },
+        "dash": {
+          "start": 23,
+          "frames": 2,
+          "fps": 8,
+          "loop": false
+        }
+      },
+      "source_alignment": {
+        "body_x": 46,
+        "foot_y": 91,
+        "source_pack_hero": "jp_hero_nobunaga"
+      }
+    }
+  },
+  "weapons": {
+    "uchigatana": [
+      {
+        "path": "res://assets/sengoku/weapons/uchigatana_00.png",
+        "grip": [
+          0,
+          22
+        ],
+        "width": 146,
+        "height": 37,
+        "evolution": "sealed",
+        "target_length": 64
+      },
+      {
+        "path": "res://assets/sengoku/weapons/uchigatana_01.png",
+        "grip": [
+          0,
+          22
+        ],
+        "width": 146,
+        "height": 37,
+        "evolution": "awakened",
+        "target_length": 64
+      },
+      {
+        "path": "res://assets/sengoku/weapons/uchigatana_02.png",
+        "grip": [
+          0,
+          22
+        ],
+        "width": 146,
+        "height": 37,
+        "evolution": "unleashed",
+        "target_length": 64
+      },
+      {
+        "path": "res://assets/sengoku/weapons/uchigatana_03.png",
+        "grip": [
+          0,
+          22
+        ],
+        "width": 146,
+        "height": 37,
+        "evolution": "ultimate",
+        "target_length": 64
+      }
+    ],
+    "naginata": [
+      {
+        "path": "res://assets/sengoku/weapons/naginata_00.png",
+        "grip": [
+          0,
+          10
+        ],
+        "width": 221,
+        "height": 83,
+        "evolution": "sealed",
+        "target_length": 96
+      },
+      {
+        "path": "res://assets/sengoku/weapons/naginata_01.png",
+        "grip": [
+          0,
+          10
+        ],
+        "width": 221,
+        "height": 83,
+        "evolution": "awakened",
+        "target_length": 96
+      },
+      {
+        "path": "res://assets/sengoku/weapons/naginata_02.png",
+        "grip": [
+          0,
+          10
+        ],
+        "width": 221,
+        "height": 83,
+        "evolution": "unleashed",
+        "target_length": 96
+      },
+      {
+        "path": "res://assets/sengoku/weapons/naginata_03.png",
+        "grip": [
+          0,
+          10
+        ],
+        "width": 221,
+        "height": 83,
+        "evolution": "ultimate",
+        "target_length": 96
+      }
+    ],
+    "nodachi": [
+      {
+        "path": "res://assets/sengoku/weapons/nodachi_00.png",
+        "grip": [
+          0,
+          46
+        ],
+        "width": 201,
+        "height": 85,
+        "evolution": "sealed",
+        "target_length": 96
+      },
+      {
+        "path": "res://assets/sengoku/weapons/nodachi_01.png",
+        "grip": [
+          0,
+          46
+        ],
+        "width": 201,
+        "height": 85,
+        "evolution": "awakened",
+        "target_length": 96
+      },
+      {
+        "path": "res://assets/sengoku/weapons/nodachi_02.png",
+        "grip": [
+          0,
+          46
+        ],
+        "width": 201,
+        "height": 85,
+        "evolution": "unleashed",
+        "target_length": 96
+      },
+      {
+        "path": "res://assets/sengoku/weapons/nodachi_03.png",
+        "grip": [
+          0,
+          46
+        ],
+        "width": 201,
+        "height": 85,
+        "evolution": "ultimate",
+        "target_length": 96
+      }
+    ],
+    "jitte": [
+      {
+        "path": "res://assets/sengoku/weapons/jitte_00.png",
+        "grip": [
+          31,
+          36
+        ],
+        "width": 120,
+        "height": 65,
+        "evolution": "sealed",
+        "target_length": 40
+      },
+      {
+        "path": "res://assets/sengoku/weapons/jitte_01.png",
+        "grip": [
+          31,
+          36
+        ],
+        "width": 120,
+        "height": 65,
+        "evolution": "awakened",
+        "target_length": 40
+      },
+      {
+        "path": "res://assets/sengoku/weapons/jitte_02.png",
+        "grip": [
+          31,
+          36
+        ],
+        "width": 120,
+        "height": 65,
+        "evolution": "unleashed",
+        "target_length": 40
+      },
+      {
+        "path": "res://assets/sengoku/weapons/jitte_03.png",
+        "grip": [
+          31,
+          36
+        ],
+        "width": 120,
+        "height": 65,
+        "evolution": "ultimate",
+        "target_length": 40
+      }
+    ]
+  }
+}
