@@ -4,7 +4,6 @@ android/.gradle/
 .godot/
 *.translation
 *.tmp
-*.apk
 *.aab
 *.pck
 *.exe
